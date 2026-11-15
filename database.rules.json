@@ -20,6 +20,9 @@
     "statusColors": {
       ".write": true
     },
+    "statusReviewRoles": {
+      ".write": true
+    },
     "clientColors": {
       ".write": true
     },
